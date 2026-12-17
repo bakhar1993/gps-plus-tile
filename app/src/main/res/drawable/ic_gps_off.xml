@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Приглушённый прицел -->
+    <path
+        android:fillAlpha="0.45"
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,4.5A7.5,7.5 0 1,0 12,19.5A7.5,7.5 0 1,0 12,4.5ZM12,6.5A5.5,5.5 0 1,1 12,17.5A5.5,5.5 0 1,1 12,6.5Z" />
+    <path
+        android:fillAlpha="0.45"
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,9.5A2.5,2.5 0 1,0 12,14.5A2.5,2.5 0 1,0 12,9.5Z" />
+    <path
+        android:fillAlpha="0.45"
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M11,1.5H13V5.5H11ZM11,18.5H13V22.5H11ZM1.5,11H5.5V13H1.5ZM18.5,11H22.5V13H18.5Z" />
+    <!-- Диагональная черта (перечёркнуто) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M3.27,2L2,3.27L20.73,22L22,20.73Z" />
+</vector>

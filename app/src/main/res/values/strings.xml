@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GPS+ Tile</string>
+    <string name="tile_label">GPS+</string>
+    <string name="state_on">On</string>
+    <string name="state_off">Off</string>
+
+    <string name="section_status">Status</string>
+    <string name="label_permission">WRITE_SECURE_SETTINGS:</string>
+    <string name="status_granted">Granted</string>
+    <string name="status_denied">Not granted</string>
+    <string name="gps_current_on">Location right now: On</string>
+    <string name="gps_current_off">Location right now: Off</string>
+
+    <string name="btn_test_toggle">Test: Toggle GPS</string>
+    <string name="btn_add_tile">Add Tile to Quick Settings</string>
+    <string name="btn_open_location_settings">Open System Location Settings</string>
+    <string name="btn_copy">Copy</string>
+    <string name="btn_privacy">Privacy Policy</string>
+
+    <string name="section_commands">One-Time Permission Setup</string>
+    <string name="label_cmd_adb">For PC (ADB):</string>
+    <string name="label_cmd_shell">On device (aShell / Shizuku):</string>
+
+    <string name="section_hint">How to Add the Tile</string>
+    <string name="hint_add_tile">1. Tap the button above, or pull down Quick Settings and tap Edit.\n2. Drag the GPS+ tile onto your Quick Settings panel.</string>
+
+    <string name="section_oem">Device-Specific Notes</string>
+    <string name="hint_oem">• Xiaomi / HyperOS / MIUI: enable \"USB debugging (Security settings)\" in Developer Options.\n• OPPO / Realme / OnePlus: enable \"Disable permission monitoring\" in Developer Options.\n• Samsung / Pixel / Honor: standard USB or Wireless debugging is sufficient.</string>
+
+    <string name="privacy_title">Privacy Policy</string>
+    <string name="privacy_message">GPS+ Tile works 100% offline.\n\n• Does not request Internet access.\n• Does not collect, store, or share personal data or location coordinates.\n• Does not run background services, schedulers, analytics, or ads.\n\nThe WRITE_SECURE_SETTINGS permission is used solely to toggle the system location switch when you tap the tile or test button.</string>
+    <string name="dialog_ok">OK</string>
+
+    <string name="toast_no_permission">WRITE_SECURE_SETTINGS is not granted. Follow the setup command below.</string>
+    <string name="toast_failed_to_apply">System blocked direct toggle. Opening Location settings.</string>
+    <string name="toast_copied">Command copied</string>
+    <string name="toast_gps_enabled">GPS enabled</string>
+    <string name="toast_gps_disabled">GPS disabled</string>
+    <string name="toast_tile_added">GPS+ tile added to Quick Settings</string>
+    <string name="toast_tile_already_added">GPS+ tile is already in Quick Settings</string>
+    <string name="toast_tile_not_added">Tile addition was cancelled</string>
+    <string name="toast_add_tile_manual">Pull down Quick Settings, tap Edit, and drag the GPS+ tile.</string>
+</resources>

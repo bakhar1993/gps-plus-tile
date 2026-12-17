@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GPS+ Tile</string>
+    <string name="tile_label">GPS+</string>
+    <string name="state_on">Вкл</string>
+    <string name="state_off">Выкл</string>
+
+    <string name="section_status">Статус</string>
+    <string name="label_permission">WRITE_SECURE_SETTINGS:</string>
+    <string name="status_granted">Выдано</string>
+    <string name="status_denied">Не выдано</string>
+    <string name="gps_current_on">Геолокация сейчас: Вкл</string>
+    <string name="gps_current_off">Геолокация сейчас: Выкл</string>
+
+    <string name="btn_test_toggle">Тест: переключить GPS</string>
+    <string name="btn_add_tile">Добавить плитку в шторку</string>
+    <string name="btn_open_location_settings">Открыть системные настройки GPS</string>
+    <string name="btn_copy">Копировать</string>
+    <string name="btn_privacy">Политика конфиденциальности</string>
+
+    <string name="section_commands">Разовая выдача прав</string>
+    <string name="label_cmd_adb">Для ПК (ADB):</string>
+    <string name="label_cmd_shell">Для телефона (aShell / Shizuku):</string>
+
+    <string name="section_hint">Как добавить плитку</string>
+    <string name="hint_add_tile">1. Нажмите кнопку выше или откройте шторку и нажмите «Изменить».\n2. Перетащите плитку «GPS+» на панель быстрых настроек.</string>
+
+    <string name="section_oem">Особенности разных смартфонов</string>
+    <string name="hint_oem">• Xiaomi / HyperOS / MIUI: в меню разработчика включите «Отладка по USB (Настройки безопасности)».\n• OPPO / Realme / OnePlus: включите «Отключить мониторинг разрешений».\n• Samsung / Pixel / Honor: достаточно обычной отладки по USB или Wi-Fi.</string>
+
+    <string name="privacy_title">Политика конфиденциальности</string>
+    <string name="privacy_message">GPS+ Tile работает полностью офлайн.\n\n• Не запрашивает доступ в интернет.\n• Не собирает, не хранит и не передаёт персональные данные или координаты.\n• Не использует фоновые сервисы, аналитику и рекламу.\n\nРазрешение WRITE_SECURE_SETTINGS используется только для переключения системного тумблера геолокации по нажатию пользователя.</string>
+    <string name="dialog_ok">Понятно</string>
+
+    <string name="toast_no_permission">Нет разрешения WRITE_SECURE_SETTINGS. Выдайте его по инструкции ниже.</string>
+    <string name="toast_failed_to_apply">Прошивка не дала переключить GPS. Открыты настройки геолокации.</string>
+    <string name="toast_copied">Команда скопирована</string>
+    <string name="toast_gps_enabled">GPS включён</string>
+    <string name="toast_gps_disabled">GPS выключен</string>
+    <string name="toast_tile_added">Плитка GPS+ добавлена в шторку</string>
+    <string name="toast_tile_already_added">Плитка GPS+ уже есть в шторке</string>
+    <string name="toast_tile_not_added">Добавление плитки отменено</string>
+    <string name="toast_add_tile_manual">Откройте шторку, нажмите «Изменить» и перетащите плитку GPS+.</string>
+</resources>
