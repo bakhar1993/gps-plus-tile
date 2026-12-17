@@ -30,12 +30,12 @@
 
    **Через ПК (ADB):**
    ```bash
-   adb shell pm grant com.bakhar.gpstoggle android.permission.WRITE_SECURE_SETTINGS
+adb shell pm grant com.local.gpstoggle android.permission.WRITE_SECURE_SETTINGS
    ```
 
    **Прямо на телефоне (aShell / Shizuku):**
    ```bash
-   pm grant com.bakhar.gpstoggle android.permission.WRITE_SECURE_SETTINGS
+ pm grant com.local.gpstoggle android.permission.WRITE_SECURE_SETTINGS
    ```
 
 3. Откройте **GPS+ Tile**, убедитесь, что статус изменился на **«Выдано»**, и нажмите **«Добавить плитку в шторку»**.
